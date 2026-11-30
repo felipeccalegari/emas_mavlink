@@ -127,9 +127,9 @@ last_gps_ns(0).
    cached LOCAL_POSITION_NED + ATTITUDE telemetry. It does not use global
    position.
 */
-!demo_guided_relative_cross_land.
+!ardupilot_cross_waypoints.
 
-+!demo_guided_relative_cross_land
++!ardupilot_cross_waypoints
   <-
     .nano_time(T1);
     .print("Time1: ", T1);
@@ -145,35 +145,35 @@ last_gps_ns(0).
     .print("Takeoff command sent to 2.0 m.");
     .reset_setpoint_local_reference;
     .print("Locked setpoint_local reference yaw after takeoff.");
-    .wait(15000);
+    .wait(5000);
 
     .print("Command: move 2 m forward.");
     .setpoint_local(2.0, 0.0, 0.0);
-    .wait(10000);
+    .wait(5000);
     .print("Command: move 2 m backward to return.");
     .setpoint_local(-2.0, 0.0, 0.0);
-    .wait(10000);
+    .wait(5000);
 
     .print("Command: move 2 m right.");
     .setpoint_local(0.0, 2.0, 0.0);
-    .wait(10000);
+    .wait(5000);
     .print("Command: move 2 m left to return.");
     .setpoint_local(0.0, -2.0, 0.0);
-    .wait(10000);
+    .wait(5000);
 
     .print("Command: move 2 m left.");
     .setpoint_local(0.0, -2.0, 0.0);
-    .wait(10000);
+    .wait(5000);
     .print("Command: move 2 m right to return.");
     .setpoint_local(0.0, 2.0, 0.0);
-    .wait(10000);
+    .wait(5000);
 
     .print("Command: move 2 m backward.");
     .setpoint_local(-2.0, 0.0, 0.0);
-    .wait(10000);
+    .wait(5000);
     .print("Command: move 2 m forward to return.");
     .setpoint_local(2.0, 0.0, 0.0);
-    .wait(10000);
+    .wait(5000);
 
     .set_mode(1, 9, 0); // ArduCopter LAND: custom-mode-enabled=1, mode=9, unused=0
     .wait(200);
