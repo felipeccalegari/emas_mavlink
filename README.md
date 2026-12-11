@@ -1,6 +1,8 @@
 # Embedded-MAS MAVLink extension
 `emas_mavlink` extends [Embedded-MAS](https://github.com/embedded-mas/embedded-mas) so [Jason](https://github.com/jason-lang/jason) BDI agents can exchange MAVLink messages with an autopilot over a serial connection. The bundled JaCaMo example uses PX4 software-in-the-loop (SITL) with Gazebo. The MAVLink bridge runs without ROS or MAVROS.
 
+[Read the project wiki for architecture, setup, and agent examples](https://github.com/felipeccalegari/emas_mavlink/wiki)
+
 ## How it works
 
 - **Connection.** `Mavlink4EmbeddedMas` opens the serial port, starts a background receiver, sends periodic ground-control-station heartbeats, and requests telemetry streams. It uses DroneFleet 1.1.11 to encode outgoing MAVLink 2 packets and decode incoming messages.
